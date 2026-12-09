@@ -1,0 +1,60 @@
+﻿Variable,Response Code,CDC Definition,Responses Reclassified,Cleaning Decision
+_RACEGR3,9,Donï¿½t know/Not sure/Refused,4217,Convert to missing
+EDUCA,9,Refused,868,Convert to missing
+INCOME3,77,Donï¿½t know/Not sure,12572,Convert to missing
+INCOME3,99,Refused,21428,Convert to missing
+EMPLOY1,9,Refused,1875,Convert to missing
+MARITAL,9,Refused,1693,Convert to missing
+RENTHOM1,7,Donï¿½t know/Not Sure,344,Convert to missing
+RENTHOM1,9,Refused,1190,Convert to missing
+PRIMINS2,77,Donï¿½t know/Not Sure,3757,Convert to missing
+PRIMINS2,99,Refused,2572,Convert to missing
+PERSDOC3,7,Donï¿½t know/Not Sure,1139,Convert to missing
+PERSDOC3,9,Refused,441,Convert to missing
+MEDCOST1,7,Donï¿½t know/Not sure,494,Convert to missing
+MEDCOST1,9,Refused,171,Convert to missing
+CHECKUP1,7,Donï¿½t know/Not sure,1362,Convert to missing
+CHECKUP1,9,Refused,239,Convert to missing
+GENHLTH,7,Donï¿½t know/Not Sure,358,Convert to missing
+GENHLTH,9,Refused,145,Convert to missing
+PHYSHLTH,77,Donï¿½t know/Not sure,3639,Convert to missing
+PHYSHLTH,99,Refused,997,Convert to missing
+MENTHLTH,77,Donï¿½t know/Not sure,2334,Convert to missing
+MENTHLTH,99,Refused,1114,Convert to missing
+DIABETE4,7,Donï¿½t know/Not Sureï¿½Go to Section 07.01 AGE,295,Convert to missing
+DIABETE4,9,Refusedï¿½Go to Section 07.01 AGE,62,Convert to missing
+CHCKDNY2,7,Donï¿½t know / Not sure,795,Convert to missing
+CHCKDNY2,9,Refused,68,Convert to missing
+CVDCRHD4,7,Donï¿½t know/Not sure,1976,Convert to missing
+CVDCRHD4,9,Refused,66,Convert to missing
+CHCCOPD3,7,Donï¿½t know / Not sure,810,Convert to missing
+CHCCOPD3,9,Refused,68,Convert to missing
+HAVARTH4,7,Donï¿½t know/Not Sure,998,Convert to missing
+HAVARTH4,9,Refused,76,Convert to missing
+ADDEPEV3,7,Donï¿½t know/Not sure,741,Convert to missing
+ADDEPEV3,9,Refused,252,Convert to missing
+DIFFWALK,7,Donï¿½t know/Not Sure,528,Convert to missing
+DIFFWALK,9,Refused,171,Convert to missing
+DIFFALON,7,Donï¿½t know/Not Sure,382,Convert to missing
+DIFFALON,9,Refused,151,Convert to missing
+BLIND,7,Donï¿½t know/Not Sure,552,Convert to missing
+BLIND,9,Refused,198,Convert to missing
+DEAF,7,Donï¿½t know/Not Sure,593,Convert to missing
+DEAF,9,Refused,178,Convert to missing
+_SMOKER3,9,Donï¿½t know/Refused/Missing Notes: SMOKE100 = 1 and SMOKEDAY = 9 or SMOKE100 = 7 or 9 or Missing,2858,Convert to missing
+EXERANY2,7,Donï¿½t know/Not Sure,371,Convert to missing
+EXERANY2,9,Refused,168,Convert to missing
+SDHTRNSP,7,Donï¿½t know/Not Sure,111,Convert to missing
+SDHTRNSP,9,Refused,75,Convert to missing
+SDHFOOD1,7,Donï¿½t know/Not Sure,229,Convert to missing
+SDHFOOD1,9,Refused,159,Convert to missing
+SDHBILLS,7,Donï¿½t know/Not Sure,164,Convert to missing
+SDHBILLS,9,Refused,143,Convert to missing
+SDHUTILS,7,Donï¿½t know/Not Sure,125,Convert to missing
+SDHUTILS,9,Refused,93,Convert to missing
+SDHEMPLY,7,Donï¿½t know/Not Sure,329,Convert to missing
+SDHEMPLY,9,Refused,447,Convert to missing
+EMTSUPRT,7,Donï¿½t know/Not sure,973,Convert to missing
+EMTSUPRT,9,Refused,377,Convert to missing
+SDLONELY,7,Donï¿½t know/Not sure,225,Convert to missing
+SDLONELY,9,Refused,213,Convert to missing

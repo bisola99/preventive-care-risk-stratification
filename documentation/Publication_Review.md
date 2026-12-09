@@ -1,0 +1,3 @@
+# Publication review
+
+Original notebook retained separately. Public notebook rebuilt from successful cohort, exploratory, training, evaluation and interpretability cells; temporary upload/download, checkpoint recovery and unfinished regression removed. All outputs cleared. Python syntax and notebook structure validated; raw data unavailable for execution testing. All 33 analytical CSVs parsed; master table counts reconciled across 38 predictors; all 18 PNGs decoded successfully. Visual appearance of every graph was not independently reviewed. 5 master-table labels match a possible encoding-artifact pattern; consult the official codebook for authoritative wording. No license selected on the researcher's behalf.

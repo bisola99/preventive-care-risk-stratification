@@ -1,0 +1,289 @@
+﻿variable,response_code,response_definition,frequency,percentage,weighted_percentage,research_variable,research_response_code,cleaning_decision
+_STATE,1,Alabama,"5,092",1.11,1.54,reporting_area_code,1,Retain original response
+_STATE,2,Alaska,"5,496",1.20,0.21,reporting_area_code,2,Retain original response
+_STATE,4,Arizona,"8,588",1.88,2.27,reporting_area_code,4,Retain original response
+_STATE,5,Arkansas,"5,344",1.17,0.92,reporting_area_code,5,Retain original response
+_STATE,6,California,"8,382",1.83,11.64,reporting_area_code,6,Retain original response
+_STATE,8,Colorado,"10,897",2.38,1.80,reporting_area_code,8,Retain original response
+_STATE,9,Connecticut,"7,213",1.58,1.11,reporting_area_code,9,Retain original response
+_STATE,10,Delaware,"4,360",0.95,0.32,reporting_area_code,10,Retain original response
+_STATE,11,District of Columbia,"3,198",0.70,0.21,reporting_area_code,11,Retain original response
+_STATE,12,Florida,"13,086",2.86,7.14,reporting_area_code,12,Retain original response
+_STATE,13,Georgia,"7,262",1.59,3.31,reporting_area_code,13,Retain original response
+_STATE,15,Hawaii,"6,636",1.45,0.43,reporting_area_code,15,Retain original response
+_STATE,16,Idaho,"4,354",0.95,0.59,reporting_area_code,16,Retain original response
+_STATE,17,Illinois,"11,980",2.62,3.75,reporting_area_code,17,Retain original response
+_STATE,18,Indiana,"13,050",2.85,2.04,reporting_area_code,18,Retain original response
+_STATE,19,Iowa,"8,735",1.91,0.95,reporting_area_code,19,Retain original response
+_STATE,20,Kansas,"10,888",2.38,0.86,reporting_area_code,20,Retain original response
+_STATE,21,Kentucky,"7,470",1.63,1.35,reporting_area_code,21,Retain original response
+_STATE,22,Louisiana,"4,547",0.99,1.34,reporting_area_code,22,Retain original response
+_STATE,23,Maine,"12,144",2.65,0.44,reporting_area_code,23,Retain original response
+_STATE,24,Maryland,"14,462",3.16,1.86,reporting_area_code,24,Retain original response
+_STATE,25,Massachusetts,"9,485",2.07,2.17,reporting_area_code,25,Retain original response
+_STATE,26,Michigan,"11,419",2.50,3.03,reporting_area_code,26,Retain original response
+_STATE,27,Minnesota,"15,199",3.32,1.71,reporting_area_code,27,Retain original response
+_STATE,28,Mississippi,"2,986",0.65,0.87,reporting_area_code,28,Retain original response
+_STATE,29,Missouri,"7,309",1.60,1.86,reporting_area_code,29,Retain original response
+_STATE,30,Montana,"6,816",1.49,0.35,reporting_area_code,30,Retain original response
+_STATE,31,Nebraska,"12,671",2.77,0.58,reporting_area_code,31,Retain original response
+_STATE,32,Nevada,"2,662",0.58,0.97,reporting_area_code,32,Retain original response
+_STATE,33,New Hampshire,"6,981",1.53,0.44,reporting_area_code,33,Retain original response
+_STATE,34,New Jersey,"8,666",1.89,2.80,reporting_area_code,34,Retain original response
+_STATE,35,New Mexico,"3,393",0.74,0.64,reporting_area_code,35,Retain original response
+_STATE,36,New York,"43,913",9.59,5.90,reporting_area_code,36,Retain original response
+_STATE,37,North Carolina,"4,325",0.95,3.32,reporting_area_code,37,Retain original response
+_STATE,38,North Dakota,"5,860",1.28,0.23,reporting_area_code,38,Retain original response
+_STATE,39,Ohio,"10,180",2.22,3.54,reporting_area_code,39,Retain original response
+_STATE,40,Oklahoma,"7,063",1.54,1.20,reporting_area_code,40,Retain original response
+_STATE,41,Oregon,"6,152",1.34,1.30,reporting_area_code,41,Retain original response
+_STATE,42,Pennsylvania,"3,513",0.77,3.95,reporting_area_code,42,Retain original response
+_STATE,44,Rhode Island,"5,467",1.19,0.34,reporting_area_code,44,Retain original response
+_STATE,45,South Carolina,"9,485",2.07,1.66,reporting_area_code,45,Retain original response
+_STATE,46,South Dakota,"5,855",1.28,0.27,reporting_area_code,46,Retain original response
+_STATE,48,Texas,"12,291",2.69,9.01,reporting_area_code,48,Retain original response
+_STATE,49,Utah,"12,782",2.79,0.97,reporting_area_code,49,Retain original response
+_STATE,50,Vermont,"6,520",1.42,0.20,reporting_area_code,50,Retain original response
+_STATE,51,Virginia,"6,860",1.50,2.64,reporting_area_code,51,Retain original response
+_STATE,53,Washington,"25,800",5.64,2.37,reporting_area_code,53,Retain original response
+_STATE,54,West Virginia,"5,816",1.27,0.54,reporting_area_code,54,Retain original response
+_STATE,55,Wisconsin,"13,096",2.86,1.79,reporting_area_code,55,Retain original response
+_STATE,56,Wyoming,"4,604",1.01,0.18,reporting_area_code,56,Retain original response
+_STATE,66,Guam,"1,660",0.36,0.04,reporting_area_code,66,Retain original response
+_STATE,72,Puerto Rico,"4,309",0.94,1.03,reporting_area_code,72,Retain original response
+_STATE,78,Virgin Islands,"1,348",0.29,0.03,reporting_area_code,78,Retain original response
+GENHLTH,1,Excellent,"64,217",14.03,15.37,self_reported_general_health,1,Retain original response
+GENHLTH,2,Very good,"145,791",31.86,30.41,self_reported_general_health,2,Retain original response
+GENHLTH,3,Good,"156,229",34.14,34.40,self_reported_general_health,3,Retain original response
+GENHLTH,4,Fair,"67,919",14.84,14.92,self_reported_general_health,4,Retain original response
+GENHLTH,5,Poor,"22,204",4.85,4.59,self_reported_general_health,5,Retain original response
+GENHLTH,7,Donï¿½t know/Not Sure,915,0.20,0.22,self_reported_general_health,NaN,Convert to missing
+GENHLTH,9,Refused,390,0.09,0.08,self_reported_general_health,NaN,Convert to missing
+GENHLTH,BLANK,Not asked or Missing,5,.,.,self_reported_general_health,NaN,Existing missing value
+PHYSHLTH,1 - 30,Number of days,"179,027",39.12,38.25,poor_physical_health_days,1 - 30,Retain original response
+PHYSHLTH,88,None,"267,576",58.47,59.28,poor_physical_health_days,0,Convert to zero days
+PHYSHLTH,77,Donï¿½t know/Not sure,"8,765",1.92,1.95,poor_physical_health_days,NaN,Convert to missing
+PHYSHLTH,99,Refused,"2,297",0.50,0.52,poor_physical_health_days,NaN,Convert to missing
+PHYSHLTH,BLANK,Not asked or Missing,5,.,.,poor_physical_health_days,NaN,Existing missing value
+MENTHLTH,1 - 30,Number of days Notes: _ _ Number of days,"179,605",39.24,42.61,poor_mental_health_days,1 - 30,Retain original response
+MENTHLTH,88,None,"269,909",58.97,55.48,poor_mental_health_days,0,Convert to zero days
+MENTHLTH,77,Donï¿½t know/Not sure,"5,594",1.22,1.34,poor_mental_health_days,NaN,Convert to missing
+MENTHLTH,99,Refused,"2,559",0.56,0.57,poor_mental_health_days,NaN,Convert to missing
+MENTHLTH,BLANK,Not asked or Missing,3,.,.,poor_mental_health_days,NaN,Existing missing value
+PRIMINS2,1,A plan purchased through an employer or union (including plans purchased through another personï¿½s employer),"155,360",33.95,37.34,primary_health_coverage_source,1,Retain original response
+PRIMINS2,2,A private nongovernmental plan that you or another family member buys on your own,"38,611",8.44,9.79,primary_health_coverage_source,2,Retain original response
+PRIMINS2,3,Medicare,"145,567",31.81,21.24,primary_health_coverage_source,3,Retain original response
+PRIMINS2,4,Medigap,386,0.08,0.10,primary_health_coverage_source,4,Retain original response
+PRIMINS2,5,Medicaid,"32,847",7.18,7.82,primary_health_coverage_source,5,Retain original response
+PRIMINS2,6,Childrenï¿½s Health Insurance Program (CHIP),144,0.03,0.07,primary_health_coverage_source,6,Retain original response
+PRIMINS2,7,Military related health care: TRICARE (CHAMPUS) / VA health care / CHAMP- VA,"16,939",3.70,3.74,primary_health_coverage_source,7,Retain original response
+PRIMINS2,8,Indian Health Service,"1,409",0.31,0.15,primary_health_coverage_source,8,Retain original response
+PRIMINS2,9,State sponsored health plan,"12,329",2.69,3.50,primary_health_coverage_source,9,Retain original response
+PRIMINS2,10,Other government program,"10,128",2.21,2.83,primary_health_coverage_source,10,Retain original response
+PRIMINS2,88,No coverage of any type,"25,406",5.55,8.12,primary_health_coverage_source,88,Retain original response
+PRIMINS2,77,Donï¿½t know/Not Sure,"12,524",2.74,3.84,primary_health_coverage_source,NaN,Convert to missing
+PRIMINS2,99,Refused,"6,017",1.31,1.45,primary_health_coverage_source,NaN,Convert to missing
+PRIMINS2,BLANK,Not asked or Missing,3,.,.,primary_health_coverage_source,NaN,Existing missing value
+PERSDOC3,1,"Yes, only one","242,393",52.96,50.62,personal_healthcare_provider,1,Retain original response
+PERSDOC3,2,More than one,"154,558",33.77,31.51,personal_healthcare_provider,2,Retain original response
+PERSDOC3,3,No,"56,106",12.26,16.60,personal_healthcare_provider,3,Retain original response
+PERSDOC3,7,Donï¿½t know/Not Sure,"3,446",0.75,0.98,personal_healthcare_provider,NaN,Convert to missing
+PERSDOC3,9,Refused,"1,164",0.25,0.29,personal_healthcare_provider,NaN,Convert to missing
+PERSDOC3,BLANK,Not asked or Missing,3,.,.,personal_healthcare_provider,NaN,Existing missing value
+MEDCOST1,1,Yes,"43,363",9.47,12.29,cost_barrier_to_care,1,Retain original response
+MEDCOST1,2,No,"412,634",90.16,87.32,cost_barrier_to_care,2,Retain original response
+MEDCOST1,7,Donï¿½t know/Not sure,"1,229",0.27,0.31,cost_barrier_to_care,NaN,Convert to missing
+MEDCOST1,9,Refused,438,0.10,0.08,cost_barrier_to_care,NaN,Convert to missing
+MEDCOST1,BLANK,Not asked or Missing,6,.,.,cost_barrier_to_care,NaN,Existing missing value
+CHECKUP1,1,Within past year (anytime less than 12 months ago),"370,023",80.85,76.93,time_since_routine_checkup,1,Retain original response
+CHECKUP1,2,Within past 2 years (1 year but less than 2 years ago),"39,655",8.66,10.20,time_since_routine_checkup,2,Retain original response
+CHECKUP1,3,Within past 5 years (2 years but less than 5 years ago),"21,480",4.69,5.99,time_since_routine_checkup,3,Retain original response
+CHECKUP1,4,5 or more years ago,"18,395",4.02,4.69,time_since_routine_checkup,4,Retain original response
+CHECKUP1,7,Donï¿½t know/Not sure,"4,615",1.01,1.19,time_since_routine_checkup,NaN,Convert to missing
+CHECKUP1,8,Never,"2,783",0.61,0.85,time_since_routine_checkup,8,Retain original response
+CHECKUP1,9,Refused,717,0.16,0.15,time_since_routine_checkup,NaN,Convert to missing
+CHECKUP1,BLANK,Not asked or Missing,2,.,.,time_since_routine_checkup,NaN,Existing missing value
+EXERANY2,1,Yes,"350,061",76.49,77.05,leisure_time_physical_activity,1,Retain original response
+EXERANY2,2,No,"106,294",23.23,22.68,leisure_time_physical_activity,2,Retain original response
+EXERANY2,7,Donï¿½t know/Not Sure,860,0.19,0.18,leisure_time_physical_activity,NaN,Convert to missing
+EXERANY2,9,Refused,452,0.10,0.09,leisure_time_physical_activity,NaN,Convert to missing
+EXERANY2,BLANK,Not asked or Missing,3,.,.,leisure_time_physical_activity,NaN,Existing missing value
+CVDCRHD4,1,Yes,"28,511",6.23,4.27,angina_or_coronary_heart_disease_history,1,Retain original response
+CVDCRHD4,2,No,"424,581",92.77,94.89,angina_or_coronary_heart_disease_history,2,Retain original response
+CVDCRHD4,7,Donï¿½t know/Not sure,"4,297",0.94,0.79,angina_or_coronary_heart_disease_history,NaN,Convert to missing
+CVDCRHD4,9,Refused,278,0.06,0.05,angina_or_coronary_heart_disease_history,NaN,Convert to missing
+CVDCRHD4,BLANK,Not asked or Missing,3,.,.,angina_or_coronary_heart_disease_history,NaN,Existing missing value
+CHCCOPD3,1,Yes,"36,921",8.07,6.27,copd_history,1,Retain original response
+CHCCOPD3,2,No,"418,575",91.46,93.25,copd_history,2,Retain original response
+CHCCOPD3,7,Donï¿½t know / Not sure,"1,921",0.42,0.44,copd_history,NaN,Convert to missing
+CHCCOPD3,9,Refused,246,0.05,0.05,copd_history,NaN,Convert to missing
+CHCCOPD3,BLANK,Not asked or Missing,7,.,.,copd_history,NaN,Existing missing value
+ADDEPEV3,1,Yes,"96,125",21.00,20.91,depressive_disorder_history,1,Retain original response
+ADDEPEV3,2,No,"358,881",78.42,78.46,depressive_disorder_history,2,Retain original response
+ADDEPEV3,7,Donï¿½t know/Not sure,"2,066",0.45,0.50,depressive_disorder_history,NaN,Convert to missing
+ADDEPEV3,9,Refused,593,0.13,0.13,depressive_disorder_history,NaN,Convert to missing
+ADDEPEV3,BLANK,Not asked or Missing,5,.,.,depressive_disorder_history,NaN,Existing missing value
+CHCKDNY2,1,Yes,"23,752",5.19,4.11,kidney_disease_history,1,Retain original response
+CHCKDNY2,2,No,"431,939",94.38,95.49,kidney_disease_history,2,Retain original response
+CHCKDNY2,7,Donï¿½t know / Not sure,"1,715",0.37,0.35,kidney_disease_history,NaN,Convert to missing
+CHCKDNY2,9,Refused,258,0.06,0.05,kidney_disease_history,NaN,Convert to missing
+CHCKDNY2,BLANK,Not asked or Missing,6,.,.,kidney_disease_history,NaN,Existing missing value
+HAVARTH4,1,Yes,"158,319",34.59,26.40,arthritis_history,1,Retain original response
+HAVARTH4,2,No,"296,778",64.85,73.02,arthritis_history,2,Retain original response
+HAVARTH4,7,Donï¿½t know/Not Sure,"2,273",0.50,0.53,arthritis_history,NaN,Convert to missing
+HAVARTH4,9,Refused,295,0.06,0.05,arthritis_history,NaN,Convert to missing
+HAVARTH4,BLANK,Not asked or Missing,5,.,.,arthritis_history,NaN,Existing missing value
+DIABETE4,1,Yes,"65,809",14.38,12.50,diabetes_status,1,Retain original response
+DIABETE4,2,"Yes, but female told only during pregnancyï¿½Go to Section 07.01 AGE","3,395",0.74,0.82,diabetes_status,2,Retain original response
+DIABETE4,3,Noï¿½Go to Section 07.01 AGE,"376,125",82.18,83.78,diabetes_status,3,Retain original response
+DIABETE4,4,"No, pre-diabetes or borderline diabetesï¿½Go to Section 07.01 AGE","11,307",2.47,2.64,diabetes_status,4,Retain original response
+DIABETE4,7,Donï¿½t know/Not Sureï¿½Go to Section 07.01 AGE,798,0.17,0.21,diabetes_status,NaN,Convert to missing
+DIABETE4,9,Refusedï¿½Go to Section 07.01 AGE,232,0.05,0.06,diabetes_status,NaN,Convert to missing
+DIABETE4,BLANK,Not asked or Missing,4,.,.,diabetes_status,NaN,Existing missing value
+MARITAL,1,Married,"229,393",50.12,49.13,marital_status,1,Retain original response
+MARITAL,2,Divorced,"58,827",12.85,10.06,marital_status,2,Retain original response
+MARITAL,3,Widowed,"49,161",10.74,6.74,marital_status,3,Retain original response
+MARITAL,4,Separated,"9,462",2.07,2.43,marital_status,4,Retain original response
+MARITAL,5,Never married,"84,851",18.54,24.78,marital_status,5,Retain original response
+MARITAL,6,A member of an unmarried couple,"21,754",4.75,5.81,marital_status,6,Retain original response
+MARITAL,9,Refused,"4,213",0.92,1.04,marital_status,NaN,Convert to missing
+MARITAL,BLANK,Not asked or Missing,9,.,.,marital_status,NaN,Existing missing value
+EDUCA,1,Never attended school or only kindergarten,723,0.16,0.35,education_level,1,Retain original response
+EDUCA,2,Grades 1 through 8 (Elementary),"9,226",2.02,4.04,education_level,2,Retain original response
+EDUCA,3,Grades 9 through 11 (Some high school),"17,200",3.76,6.72,education_level,3,Retain original response
+EDUCA,4,Grade 12 or GED (High school graduate),"115,877",25.32,27.22,education_level,4,Retain original response
+EDUCA,5,College 1 year to 3 years (Some college or technical school),"120,732",26.38,29.47,education_level,5,Retain original response
+EDUCA,6,College 4 years or more (College graduate),"191,549",41.85,31.60,education_level,6,Retain original response
+EDUCA,9,Refused,"2,356",0.51,0.60,education_level,NaN,Convert to missing
+EDUCA,BLANK,Not asked or Missing,7,.,.,education_level,NaN,Existing missing value
+RENTHOM1,1,Own,"312,589",68.30,67.55,housing_tenure,1,Retain original response
+RENTHOM1,2,Rent,"118,460",25.88,25.53,housing_tenure,2,Retain original response
+RENTHOM1,3,Other arrangement,"22,677",4.95,5.71,housing_tenure,3,Retain original response
+RENTHOM1,7,Donï¿½t know/Not Sure,"1,101",0.24,0.46,housing_tenure,NaN,Convert to missing
+RENTHOM1,9,Refused,"2,835",0.62,0.76,housing_tenure,NaN,Convert to missing
+RENTHOM1,BLANK,Not asked or Missing,8,.,.,housing_tenure,NaN,Existing missing value
+EMPLOY1,1,Employed for wages,"186,378",41.02,46.50,employment_status,1,Retain original response
+EMPLOY1,2,Self-employed,"39,146",8.62,9.53,employment_status,2,Retain original response
+EMPLOY1,3,Out of work for 1 year or more,"8,953",1.97,2.60,employment_status,3,Retain original response
+EMPLOY1,4,Out of work for less than 1 year,"10,812",2.38,3.29,employment_status,4,Retain original response
+EMPLOY1,5,A homemaker,"17,832",3.92,5.04,employment_status,5,Retain original response
+EMPLOY1,6,A student,"11,473",2.53,4.83,employment_status,6,Retain original response
+EMPLOY1,7,Retired,"146,916",32.33,20.65,employment_status,7,Retain original response
+EMPLOY1,8,Unable to work,"27,758",6.11,6.09,employment_status,8,Retain original response
+EMPLOY1,9,Refused,"5,099",1.12,1.48,employment_status,NaN,Convert to missing
+EMPLOY1,BLANK,Not asked or Missing,"3,303",.,.,employment_status,NaN,Existing missing value
+INCOME3,1,"Less than $10,000","10,258",2.29,2.84,household_income_category,1,Retain original response
+INCOME3,2,"Less than $15,000 ($10,000 to < $15,000)","10,542",2.35,2.18,household_income_category,2,Retain original response
+INCOME3,3,"Less than $20,000 ($15,000 to < $20,000)","13,662",3.05,3.11,household_income_category,3,Retain original response
+INCOME3,4,"Less than $25,000 ($20,000 to < $25,000)","19,841",4.42,4.27,household_income_category,4,Retain original response
+INCOME3,5,"Less than $35,000 ($25,000 to < $35,000)","41,702",9.30,9.13,household_income_category,5,Retain original response
+INCOME3,6,"Less than $50,000 ($35,000 to < $50,000)","49,686",11.08,10.33,household_income_category,6,Retain original response
+INCOME3,7,"Less than $75,000 ($50,000 to < $75,000)","60,709",13.54,12.28,household_income_category,7,Retain original response
+INCOME3,8,"Less than $100,000 ($75,000 to < $100,000)","51,700",11.53,10.80,household_income_category,8,Retain original response
+INCOME3,9,"Less than $150,000 ($100,000 to < $150,000)","55,778",12.44,12.16,household_income_category,9,Retain original response
+INCOME3,10,"Less than $200,000 ($150,000 to < $200,000)","26,675",5.95,6.38,household_income_category,10,Retain original response
+INCOME3,11,"$200,000 or more","29,694",6.62,7.77,household_income_category,11,Retain original response
+INCOME3,77,Donï¿½t know/Not sure,"37,113",8.28,10.07,household_income_category,NaN,Convert to missing
+INCOME3,99,Refused,"41,041",9.15,8.67,household_income_category,NaN,Convert to missing
+INCOME3,BLANK,Not asked or Missing,"9,269",.,.,household_income_category,NaN,Existing missing value
+DEAF,1,Yes,"40,990",9.26,6.97,serious_hearing_difficulty,1,Retain original response
+DEAF,2,No,"399,577",90.28,92.65,serious_hearing_difficulty,2,Retain original response
+DEAF,7,Donï¿½t know/Not Sure,"1,314",0.30,0.24,serious_hearing_difficulty,NaN,Convert to missing
+DEAF,9,Refused,711,0.16,0.14,serious_hearing_difficulty,NaN,Convert to missing
+DEAF,BLANK,Not asked or Missing,"15,078",.,.,serious_hearing_difficulty,NaN,Existing missing value
+BLIND,1,Yes,"24,479",5.55,5.64,serious_vision_difficulty,1,Retain original response
+BLIND,2,No,"415,197",94.06,93.96,serious_vision_difficulty,2,Retain original response
+BLIND,7,Donï¿½t know/Not Sure,"1,128",0.26,0.24,serious_vision_difficulty,NaN,Convert to missing
+BLIND,9,Refused,618,0.14,0.16,serious_vision_difficulty,NaN,Convert to missing
+BLIND,BLANK,Not asked or Missing,"16,248",.,.,serious_vision_difficulty,NaN,Existing missing value
+DIFFWALK,1,Yes,"71,425",16.27,13.50,serious_walking_or_stair_difficulty,1,Retain original response
+DIFFWALK,2,No,"365,793",83.32,86.15,serious_walking_or_stair_difficulty,2,Retain original response
+DIFFWALK,7,Donï¿½t know/Not Sure,"1,193",0.27,0.22,serious_walking_or_stair_difficulty,NaN,Convert to missing
+DIFFWALK,9,Refused,587,0.13,0.13,serious_walking_or_stair_difficulty,NaN,Convert to missing
+DIFFWALK,BLANK,Not asked or Missing,"18,672",.,.,serious_walking_or_stair_difficulty,NaN,Existing missing value
+DIFFALON,1,Yes,"35,043",8.02,7.91,difficulty_doing_errands_alone,1,Retain original response
+DIFFALON,2,No,"400,566",91.63,91.74,difficulty_doing_errands_alone,2,Retain original response
+DIFFALON,7,Donï¿½t know/Not Sure,972,0.22,0.22,difficulty_doing_errands_alone,NaN,Convert to missing
+DIFFALON,9,Refused,556,0.13,0.12,difficulty_doing_errands_alone,NaN,Convert to missing
+DIFFALON,BLANK,Not asked or Missing,"20,533",.,.,difficulty_doing_errands_alone,NaN,Existing missing value
+EMTSUPRT,1,Always,"96,541",47.45,46.15,emotional_support,1,Retain original response
+EMTSUPRT,2,Usually,"59,933",29.46,28.61,emotional_support,2,Retain original response
+EMTSUPRT,3,Sometimes,"27,111",13.32,14.51,emotional_support,3,Retain original response
+EMTSUPRT,4,Rarely,"8,670",4.26,4.59,emotional_support,4,Retain original response
+EMTSUPRT,5,Never,"8,369",4.11,4.76,emotional_support,5,Retain original response
+EMTSUPRT,7,Donï¿½t know/Not sure,"2,009",0.99,1.03,emotional_support,NaN,Convert to missing
+EMTSUPRT,9,Refused,829,0.41,0.35,emotional_support,NaN,Convert to missing
+EMTSUPRT,BLANK,Not asked or Missing,"254,208",.,.,emotional_support,NaN,Existing missing value
+SDLONELY,1,Always,"5,064",2.49,2.92,loneliness,1,Retain original response
+SDLONELY,2,Usually,"7,455",3.67,4.29,loneliness,2,Retain original response
+SDLONELY,3,Sometimes,"47,449",23.35,24.28,loneliness,3,Retain original response
+SDLONELY,4,Rarely,"65,222",32.10,30.75,loneliness,4,Retain original response
+SDLONELY,5,Never,"76,943",37.87,37.23,loneliness,5,Retain original response
+SDLONELY,7,Donï¿½t know/Not sure,555,0.27,0.28,loneliness,NaN,Convert to missing
+SDLONELY,9,Refused,513,0.25,0.25,loneliness,NaN,Convert to missing
+SDLONELY,BLANK,Not asked or Missing,"254,469",.,.,loneliness,NaN,Existing missing value
+SDHEMPLY,1,Yes,"18,682",9.20,12.42,job_loss_or_reduced_hours,1,Retain original response
+SDHEMPLY,2,No,"182,836",90.07,86.77,job_loss_or_reduced_hours,2,Retain original response
+SDHEMPLY,7,Donï¿½t know/Not Sure,612,0.30,0.37,job_loss_or_reduced_hours,NaN,Convert to missing
+SDHEMPLY,9,Refused,853,0.42,0.44,job_loss_or_reduced_hours,NaN,Convert to missing
+SDHEMPLY,BLANK,Not asked or Missing,"254,687",.,.,job_loss_or_reduced_hours,NaN,Existing missing value
+SDHFOOD1,1,Always,"4,675",2.31,2.60,food_insecurity,1,Retain original response
+SDHFOOD1,2,Usually,"4,022",1.99,2.46,food_insecurity,2,Retain original response
+SDHFOOD1,3,Sometimes,"15,376",7.59,9.70,food_insecurity,3,Retain original response
+SDHFOOD1,4,Rarely,"17,479",8.63,10.03,food_insecurity,4,Retain original response
+SDHFOOD1,5,Never,"159,988",79.02,74.75,food_insecurity,5,Retain original response
+SDHFOOD1,7,Donï¿½t know/Not Sure,522,0.26,0.24,food_insecurity,NaN,Convert to missing
+SDHFOOD1,9,Refused,392,0.19,0.22,food_insecurity,NaN,Convert to missing
+SDHFOOD1,BLANK,Not asked or Missing,"255,216",.,.,food_insecurity,NaN,Existing missing value
+SDHBILLS,1,Yes,"18,738",9.27,11.98,difficulty_paying_bills,1,Retain original response
+SDHBILLS,2,No,"182,709",90.35,87.51,difficulty_paying_bills,2,Retain original response
+SDHBILLS,7,Donï¿½t know/Not Sure,393,0.19,0.27,difficulty_paying_bills,NaN,Convert to missing
+SDHBILLS,9,Refused,378,0.19,0.24,difficulty_paying_bills,NaN,Convert to missing
+SDHBILLS,BLANK,Not asked or Missing,"255,452",.,.,difficulty_paying_bills,NaN,Existing missing value
+SDHUTILS,1,Yes,"12,681",6.28,7.47,utility_insecurity,1,Retain original response
+SDHUTILS,2,No,"188,727",93.43,92.10,utility_insecurity,2,Retain original response
+SDHUTILS,7,Donï¿½t know/Not Sure,329,0.16,0.24,utility_insecurity,NaN,Convert to missing
+SDHUTILS,9,Refused,271,0.13,0.19,utility_insecurity,NaN,Convert to missing
+SDHUTILS,BLANK,Not asked or Missing,"255,662",.,.,utility_insecurity,NaN,Existing missing value
+SDHTRNSP,1,Yes,"13,509",6.70,7.83,transportation_barrier,1,Retain original response
+SDHTRNSP,2,No,"187,734",93.06,91.88,transportation_barrier,2,Retain original response
+SDHTRNSP,7,Donï¿½t know/Not Sure,263,0.13,0.13,transportation_barrier,NaN,Convert to missing
+SDHTRNSP,9,Refused,228,0.11,0.15,transportation_barrier,NaN,Convert to missing
+SDHTRNSP,BLANK,Not asked or Missing,"255,936",.,.,transportation_barrier,NaN,Existing missing value
+_METSTAT,1,"Metropolitan counties (_URBNRRL = 1,2,3,4)","317,079",71.57,85.48,metropolitan_status,1,Retain original response
+_METSTAT,2,"Nonmetropolitan counties (_URBNRRL = 5,6)","125,968",28.43,14.52,metropolitan_status,2,Retain original response
+_METSTAT,BLANK,Not defined or Missing,"14,623",.,.,metropolitan_status,NaN,Existing missing value
+_URBSTAT,1,"Urban counties (_URBNRRL = 1,2,3,4,5)","383,253",86.50,93.88,urban_rural_status,1,Retain original response
+_URBSTAT,2,Rural counties (_URBNRRL = 6),"59,794",13.50,6.12,urban_rural_status,2,Retain original response
+_URBSTAT,BLANK,Not defined or Missing,"14,623",.,.,urban_rural_status,NaN,Existing missing value
+_RACEGR3,1,"White only, Non-Hispanic","329,346",71.96,55.99,race_ethnicity,1,Retain original response
+_RACEGR3,2,"Black only, Non-Hispanic","35,172",7.69,11.53,race_ethnicity,2,Retain original response
+_RACEGR3,3,"Other race only, Non-Hispanic","24,917",5.44,8.59,race_ethnicity,3,Retain original response
+_RACEGR3,4,"Multiracial, Non-Hispanic","10,486",2.29,2.58,race_ethnicity,4,Retain original response
+_RACEGR3,5,Hispanic,"48,646",10.63,19.23,race_ethnicity,5,Retain original response
+_RACEGR3,9,Donï¿½t know/Not sure/Refused,"9,103",1.99,2.07,race_ethnicity,NaN,Convert to missing
+_SEX,1,Male Notes: SEXVAR=1,"217,507",47.52,49.12,calculated_sex,1,Retain original response
+_SEX,2,Female Notes: SEXVAR=2,"240,163",52.48,50.88,calculated_sex,2,Retain original response
+_AGE80,18 - 24,Imputed Age 18 to 24,"29,694",6.49,12.18,imputed_age_years,18 - 24,Retain original response
+_AGE80,25 - 29,Imputed Age 25 to 29,"23,709",5.18,7.59,imputed_age_years,25 - 29,Retain original response
+_AGE80,30 - 34,Imputed Age 30 to 34,"26,285",5.74,9.11,imputed_age_years,30 - 34,Retain original response
+_AGE80,35 - 39,Imputed Age 35 to 39,"29,024",6.34,7.88,imputed_age_years,35 - 39,Retain original response
+_AGE80,40 - 44,Imputed Age 40 to 44,"31,394",6.86,8.82,imputed_age_years,40 - 44,Retain original response
+_AGE80,45 - 49,Imputed Age 45 to 49,"29,749",6.50,6.97,imputed_age_years,45 - 49,Retain original response
+_AGE80,50 - 54,Imputed Age 50 to 54,"34,709",7.58,8.28,imputed_age_years,50 - 54,Retain original response
+_AGE80,55 - 59,Imputed Age 55 to 59,"36,677",8.01,7.16,imputed_age_years,55 - 59,Retain original response
+_AGE80,60 - 64,Imputed Age 60 to 64,"43,603",9.53,8.46,imputed_age_years,60 - 64,Retain original response
+_AGE80,65 - 69,Imputed Age 65 to 69,"47,865",10.46,7.08,imputed_age_years,65 - 69,Retain original response
+_AGE80,70 - 74,Imputed Age 70 to 74,"46,115",10.08,6.40,imputed_age_years,70 - 74,Retain original response
+_AGE80,75 - 79,Imputed Age 75 to 79,"37,076",8.10,4.80,imputed_age_years,75 - 79,Retain original response
+_AGE80,80 - 99,Imputed Age 80 or older,"41,770",9.13,5.26,imputed_age_years,80 - 99,Retain original response
+_BMI5CAT,1,Underweight Notes: _BMI5 < 1850 (_BMI5 has 2 implied decimal places),"7,377",1.78,2.09,bmi_category,1,Retain original response
+_BMI5CAT,2,Normal Weight Notes: 1850 <= _BMI5 < 2500,"121,053",29.20,30.13,bmi_category,2,Retain original response
+_BMI5CAT,3,Overweight Notes: 2500 <= _BMI5 < 3000,"146,563",35.35,34.67,bmi_category,3,Retain original response
+_BMI5CAT,4,Obese Notes: 3000 <= _BMI5 < 9999,"139,640",33.68,33.11,bmi_category,4,Retain original response
+_BMI5CAT,BLANK,Donï¿½t know/Refused/Missing Notes: _BMI5 = 9999,"43,037",.,.,bmi_category,NaN,Existing missing value
+_SMOKER3,1,Current smoker - now smokes every day Notes: SMOKE100 = 1 and SMOKEDAY = 1,"33,118",7.24,6.68,smoking_status,1,Retain original response
+_SMOKER3,2,Current smoker - now smokes some days Notes: SMOKE100 = 1 and SMOKEDAY = 2,"13,976",3.05,3.29,smoking_status,2,Retain original response
+_SMOKER3,3,Former smoker Notes: SMOKE100 = 1 and SMOKEDAY = 3,"119,598",26.13,22.57,smoking_status,3,Retain original response
+_SMOKER3,4,Never smoked Notes: SMOKE100 = 2,"258,956",56.58,59.45,smoking_status,4,Retain original response
+_SMOKER3,9,Donï¿½t know/Refused/Missing Notes: SMOKE100 = 1 and SMOKEDAY = 9 or SMOKE100 = 7 or 9 or Missing,"32,022",7.00,8.01,smoking_status,NaN,Convert to missing

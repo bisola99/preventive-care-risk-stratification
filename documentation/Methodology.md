@@ -1,0 +1,9 @@
+# Methodology
+
+The original 2024 BRFSS file contained 457,670 rows and 301 variables. Restrict to imputed ages 45–75 and _CRCREC3 codes 1–3; codes 2 and 3 define existing gaps. Exclude 19,895 age-eligible respondents with missing outcomes. Retain 227,647 respondents. Apply variable-specific missing codes and convert 88 to zero for physical and mental unhealthy days. See data dictionaries and quality audits for details.
+
+Explore 38 predictors across nine domains. The regenerated master table retains individual numerical values (307 rows); graphs exclude missing and categories with fewer than 200 respondents. Optional SDOH comparisons use available responses only. Weighted prevalence uses _LLCPWT; no design-based confidence intervals are reported.
+
+Use 29 predictors (exclude seven optional SDOH variables, state and metropolitan status). Stratified 70/15/15 split, seed 42. Training-only median imputation, categorical missing sentinel, one-hot encoding and scaling. Train unweighted age-only and multivariable logistic regression and histogram gradient boosting (150 maximum iterations, learning rate 0.08, 31 maximum leaf nodes, minimum leaf size 50, L2 regularization 1, early stopping). Select by validation ROC-AUC. Evaluate test discrimination, average precision, Brier score and weighted descriptive metrics. Select threshold by validation Youden J; define priority groups by validation median and 80th percentile. Assess subgroup metrics only for groups with at least 200 respondents and 30 cases of each class. Calibration uses ten equal-width bins. Permutation importance uses 10,000 stratified validation observations and five repeats.
+
+The exploratory analysis preceded splitting; internal results are not independent external validation. Complex survey regression was interrupted and excluded. See the notebook for executable specifications and the report for findings.

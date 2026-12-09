@@ -1,0 +1,14 @@
+Python version:
+3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+
+Python dependencies:
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
+joblib==1.6.0
+beautifulsoup4==4.13.5
+threadpoolctl==3.8.0
+
+Original research environment: Google Colab
+R survey regression: deferred experimental analysis

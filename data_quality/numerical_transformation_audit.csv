@@ -1,0 +1,3 @@
+﻿Variable,Original Code,Transformed Value,Values Transformed,Minimum,Maximum,Missing Values,Validation
+PHYSHLTH,88,0,132108,0.0,30.0,4638,PASSED
+MENTHLTH,88,0,143753,0.0,30.0,3448,PASSED
